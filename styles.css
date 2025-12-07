@@ -1,0 +1,68 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Garamond', serif
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    background: url(img/project-3.jpg) no-repeat center center / cover;
+}
+
+.container {
+    width: 550px;
+    height: 450px;
+}
+
+.header {
+    font-size: 1rem;
+    color: #fff;
+    background-color: #282F35;
+    opacity: 80%;
+    padding: 10px;
+    box-shadow: 0 0 50px rgba(45, 0, 0, 0.5);
+    border-radius: 15px 15px 0 0;
+}
+
+.main-content {
+    background-color: #fff;
+    opacity: 80%;
+    border-radius: 0 0 15px 15px;
+    padding: 50px 40px;
+    box-shadow: 0 0 50px rgba(45, 0, 0, 0.5);
+}
+
+.main-content .text-area {
+    font-size: 1.4rem;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+.main-content .person {
+    font-size: 1rem;
+    font-weight: lighter;
+    color: darkgreen;
+    text-transform: uppercase;
+    margin: 20px auto;
+
+}
+
+.button-area button {
+    background-color: #4174A5;
+    color: #fff;
+    font-size: 1rem;
+    padding: 10px 15px;
+    margin: 0 auto;
+    border-radius: 12px;
+    border: 0;
+}
+
+.button-area button:active {
+    background-color: lightblue;
+}
